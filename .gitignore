@@ -1,0 +1,10 @@
+bin/
+obj/
+userdata/
+android/build/
+android/assets/
+android/*.keystore
+*.exe
+*.apk
+*.dll
+*.idsig
