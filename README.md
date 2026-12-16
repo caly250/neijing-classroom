@@ -52,4 +52,4 @@ $env:ANDROID_SDK_ROOT = "你的AndroidSDK目录"
 
 ## 开源协议
 
-本项目基于 [MIT License](LICENSE) 开源。
+本项目基于 [GNU AGPL-3.0](LICENSE) 开源。
